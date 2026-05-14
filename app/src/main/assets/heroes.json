@@ -1,0 +1,68 @@
+[
+  {
+    "district": "Belagavi",
+    "heroName": "Kittur Rani Chennamma",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Kittur_Chennamma.jpg/220px-Kittur_Chennamma.jpg",
+    "language": "English",
+    "storyPages": [
+      "Kittur Rani Chennamma was a brave queen...",
+      "She fought against the British..."
+    ],
+    "quiz": [
+      {
+        "question": "Who did she fight?",
+        "answer": "British"
+      }
+    ],
+    "statueLocation": "Belagavi",
+    "districtUrl": "https://en.wikipedia.org/wiki/Belagavi_district"
+  },
+  {
+    "district": "Shivamogga",
+    "heroName": "Keladi Chennamma",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Statue_of_Keladi_Chennamma.jpg/220px-Statue_of_Keladi_Chennamma.jpg",
+    "language": "Kannada",
+    "storyPages": [
+      "Keladi Chennamma was the queen of Keladi Nayaka kingdom..."
+    ],
+    "quiz": [],
+    "statueLocation": "Sagar",
+    "districtUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+  },
+  {
+    "district": "Chitradurga",
+    "heroName": "Onake Obavva",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Onake_Obavva_Statue_Chitradurga.jpg/220px-Onake_Obavva_Statue_Chitradurga.jpg",
+    "language": "Kannada",
+    "storyPages": [
+      "Onake Obavva was a brave woman who fought the forces of Hyder Ali..."
+    ],
+    "quiz": [],
+    "statueLocation": "Chitradurga Fort",
+    "districtUrl": "https://en.wikipedia.org/wiki/Chitradurga_district"
+  },
+  {
+    "district": "Mysuru",
+    "heroName": "Sangolli Rayanna",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Sangolli_Rayanna.jpg/220px-Sangolli_Rayanna.jpg",
+    "language": "Kannada",
+    "storyPages": [
+      "Sangolli Rayanna was a prominent warrior and freedom fighter..."
+    ],
+    "quiz": [],
+    "statueLocation": "Nandagad",
+    "districtUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+  },
+  {
+    "district": "Dakshina Kannada",
+    "heroName": "Rani Abbakka Chowta",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Rani_Abbakka_statue.JPG/220px-Rani_Abbakka_statue.JPG",
+    "language": "Kannada",
+    "storyPages": [
+      "Rani Abbakka Chowta was the first Tuluva Queen of Ullal..."
+    ],
+    "quiz": [],
+    "statueLocation": "Ullal",
+    "districtUrl": "https://en.wikipedia.org/wiki/Dakshina_Kannada"
+  }
+]
